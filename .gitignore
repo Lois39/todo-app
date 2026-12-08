@@ -3,4 +3,5 @@ node_modules/
 dist/
 
 # restored after malware removal
-config.bat
+
+.env*
